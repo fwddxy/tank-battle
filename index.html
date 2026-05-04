@@ -265,9 +265,9 @@ function startGame() {
   explosions = [];
 
   tanks = [
-    makeTank(0, 2 * TILE + 4, 2 * TILE + 4, 0, '#4fc3f7',
+    makeTank(0, 1 * TILE + TILE / 2, 1 * TILE + TILE / 2, 0, '#4fc3f7',
       { up: 'KeyW', down: 'KeyS', left: 'KeyA', right: 'KeyD', shoot: 'Space' }),
-    makeTank(1, (COLS - 3) * TILE + 4, (ROWS - 3) * TILE + 4, Math.PI, '#ef5350',
+    makeTank(1, (COLS - 2) * TILE + TILE / 2, (ROWS - 2) * TILE + TILE / 2, Math.PI, '#ef5350',
       { up: 'ArrowUp', down: 'ArrowDown', left: 'ArrowLeft', right: 'ArrowRight', shoot: 'Enter' }),
   ];
 
